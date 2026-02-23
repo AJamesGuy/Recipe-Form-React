@@ -71,9 +71,5 @@ export const validate = (formData) => {
     errors.ingredients = "Add at least one ingredient.";
   }
 
-  if (formData.instructions.length === 0) {
-    errors.instructions = "Add at least one instruction.";
-  }
-
   return errors;
 };
