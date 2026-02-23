@@ -1,0 +1,4 @@
+--Sunlit Clay: #dda15e;
+--Cornsilk: #FEFAE0;
+--Olivegreen: #606C38;
+--Papaya Whip: #FAEDCD;

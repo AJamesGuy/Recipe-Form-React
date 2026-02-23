@@ -1,0 +1,159 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FEFAE0;
+    color: #606C38;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #FEFAE0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(96, 108, 56, 0.2);
+    width: 25vw;
+    border: 2px solid #dda15e;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #dda15e;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #606C38;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    height: auto;
+    background-color: #FAEDCD;
+    padding: 20px;
+    width: 50vw;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    color: #606C38;
+    background-color: #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    resize: none;
+}
+
+#difficultyLevel {
+    background-color:#FAEDCD;
+    color:#606C38;
+    border-radius: 3px;
+    width: 75px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+#category {
+    background-color:#FAEDCD;
+    color:#606C38;
+    border-radius: 3px;
+    width: 115px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+#cuisineType {
+    background-color:#FAEDCD;
+    color:#606C38;
+    border-radius: 3px;
+    width: 115px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+#Unit {
+    background-color:#FAEDCD;
+    color:#606C38;
+    border-radius: 3px;
+    width: 115px;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+#addIngredient {
+    display: block;
+    margin: 15px 0px;
+    background-color: #606C38;
+    border-radius: 15px;
+    width: auto;
+    height: auto;
+    font-size: 14px;
+    color: white;
+
+}
+
+.submitBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#formSubmit {
+    background-color: rgb(0, 0, 155);
+    border-radius: 20px;
+    width: auto;
+    height: auto;
+    font-weight: 100;
+    font-size: 17px;
+
+}
+
+
+
+.recipe-card {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.recipe-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+}
